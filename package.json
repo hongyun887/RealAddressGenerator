@@ -19,6 +19,7 @@
   "license": "MIT",
   "devDependencies": {
     "vite": "^5.0.0"
+    "terser": "^5.31.0",
   },
   "homepage": "https://addressgen.top"
 }
